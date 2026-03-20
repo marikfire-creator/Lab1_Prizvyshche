@@ -1,13 +1,10 @@
-#iclude <iostream>
-#include <windows.h>
-
+#include <iostream>
 using namespace std;
-int main()
-{
 
-	setconsoleCP(1251);
-	setconsoleOutputCP(1251);
-
-	int a.b;
-	cout << "Калькулятор 1.0" << endl;
+int main() {
+    int a, b;
+    cout << "Calculator v1.0" << endl;
+    cout << "Enter a and b: ";
+    cin >> a >> b;
+    cout << "Sum = " << (a + b) << endl;
 }
